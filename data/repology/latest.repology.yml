@@ -3,5 +3,17 @@
   visiblename: zoro
   version: "20240828"
   origversion: null
-  status: unique
+  status: newest
   summary: Expose local server to external network
+- repo: aur
+  srcname: zoro-bin
+  binname: zoro-bin
+  visiblename: zoro-bin
+  version: "20240828"
+  origversion: 20240828-1
+  status: newest
+  summary: Expose a local server to the internet
+  maintainers:
+    - ahp@aur
+  licenses:
+    - GPL-3.0-only
